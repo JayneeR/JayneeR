@@ -1,16 +1,21 @@
-## Hi there 👋
+# 🧠 Jaynee Rawal | Lead AI Systems Researcher
 
-<!--
-**JayneeR/JayneeR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## **Bridging Applied Electronics with Frontier AI Reliability.**
 
-Here are some ideas to get you started:
+Expert in **AI Benchmarking**, **Environmental Data Science**, and **Intelligent Instrumentation**. I build State-of-the-Art systems to quantify intelligence and safeguard planetary health.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+--- 
+### 🧪 Specialized Portfolio
+| Project | Focus | Tech Stack |
+| :--- | :--- | :--- |
+| [**ai-expert-benchmark-suite**](https://github.com/JayneeR/ai-expert-benchmark-suite) | Expert-level LLM Evaluation | PyTorch, FastAPI, CoT Verification |
+| [**environmental-emission-analyzer**](https://github.com/JayneeR/environmental-emission-analyzer) | Spatio-temporal PM Forecasting | SciPy, Streamlit, Gaussian Processes |
+| [**smart-groundwater-monitor**](https://github.com/JayneeR/smart-groundwater-monitor) | Sensor Fusion & Anomaly Det. | Kalman Filters, Neural Autoencoders |
+
+--- 
+### 📊 Engineering Pulse
+![Stats](https://github-readme-stats.vercel.app/api?username=JayneeR&show_icons=true&theme=tokyonight)
+![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JayneeR&layout=compact&theme=tokyonight)
+
+--- 
+*“Engineering intelligence for a sustainable and expert-verified future.”*
